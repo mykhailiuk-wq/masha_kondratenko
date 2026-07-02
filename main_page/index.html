@@ -9,14 +9,26 @@
       <h1>No</h1>
     </section>
   <div id="extra-bg">
+
     <header>
       <img src="../main_page/images/logo-white.svg" class="logo" alt="">
-      <div class="burger-btn">
-        <div class="bar"></div>
-        <div class="bar"></div>
-        <div class="bar"></div>
+      <div class="hamburger-menu">
+        <input type="checkbox" id="menu-toggle">
+        <label class="burger-btn" for="menu-toggle">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </label>
+        <ul class="menu__box">
+          <li><a class="menu__item" href="#">Головна</a></li>
+          <li><a class="menu__item" href="#">Пісні</a></li>
+          <li><a class="menu__item" href="#">Співпраця</a></li>
+          <li><a class="menu__item" href="#">Блог</a></li>
+          <li><a class="menu__item" href="#">Контакти</a></li>
+        </ul>
       </div>
     </header>
+
     <div id="description">
       <p>“No Time to Cry” is a poignant song by Ukrainian artist 
       Masha Kondratenko, reflecting the emotional landscape 
@@ -26,8 +38,9 @@
       and rooted in tradition</p>
       <h2>TIME TO CRY</h2>
       <button>Learn More</button>
+      <img id="song-cover" src="../main_page/images/song-cover.png" alt="">
     </div>
-    <img id="song-cover" src="../main_page/images/song-cover.png" alt="">
+    
   </div>
 </body>
 </html>
