@@ -249,3 +249,123 @@ button:hover {
 .about-point > p {
   max-width: 120px;
 }
+
+.shop {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.shop > article {
+  width: 100%;
+  max-width: fit-content;
+  box-sizing: border-box;
+  height: fit-content;
+  background-color: #fff;
+  padding: 20px;
+}
+
+article > img {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-family: 'Tinos';
+  font-weight: bold;
+  font-size: 18px;
+  color: #000;
+}
+
+.search-bar {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+  height: fit-content;
+  padding: 12px;
+  color: #fff;
+  font-family: 'Tinos';
+  font-size: 16px;
+  color: #000000;
+  font-weight: medium;
+  border-radius: 0;
+  border: none;
+  transition: #000000 1s ease;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #FFFFFF;
+  transition: ease-in, 0.3s;
+}
+
+.search-bar:focus {
+  border-color: #fff;
+  outline: none;
+}
+
+.shop-header {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .shop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .shop {
+    grid-template-columns: 1fr;
+  }
+
+  .shop > article {
+    padding: 16px;
+  }
+
+  article > img {
+    max-width: 100%;
+  }
+
+  .search-bar {
+    max-width: none;
+  }
+}
+
+.search-button {
+  width: fit-content;
+  height: fit-content;
+  padding: 12px;
+  color: #fff;
+  font-family: 'Tinos';
+  color: #000000;
+  font-weight: bold;
+  border-radius: 0;
+  border: none;
+  transition: #000000 1s ease;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #FFFFFF;
+  transition: ease-in, 0.3s;
+  cursor: pointer;
+}
+
+.search-container {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  max-width: 400px;
+}
