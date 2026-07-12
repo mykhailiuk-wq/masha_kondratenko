@@ -2,6 +2,8 @@
 <html>
 <head>
  <link rel="stylesheet" href="styles.css">
+ <link rel="icon" href="images/favicon.png" type="image/png" sizes="32x32">
+ <link rel="shortcut icon" href="images/favicon.png" type="image/png">
  <title>Masha Kondratenko</title>
 </head>
 <body>
@@ -23,6 +25,8 @@
           <li><a class="menu__item" href="#">PARTNERSHIP</a></li>
           <li><a class="menu__item" href="#">CONTACTS</a></li>
           <li><a class="menu__item" href="#">PRODUCTS</a></li>
+          <li><a class="menu__item" href="#">CONCERTS</a></li>
+          <li><a class="menu__item" href="#">SONGS</a></li>
         </ul>
       </div>
     </header>
@@ -78,45 +82,183 @@
         <img src="./images/t-shirt.webp" alt="">
         <h3>product 1</h3>
         <p>Description of product 1</p>
-        <p class="price">$19.99</p>
-        <button>Add to Cart</button>
+        <div class="purchase">
+          <p class="price">$19.99</p>
+          <button class="purchase-button">Add to Cart</button>
+        </div>
       </article>
       <article>
         <img src="./images/t-shirt.webp" alt="">
         <h3>product 2</h3>
         <p>Description of product 2</p>
-        <p class="price">$29.99</p>
-        <button>Add to Cart</button>
+        <div class="purchase">
+          <p class="price">$29.99</p>
+          <button class="purchase-button">Add to Cart</button>
+        </div>
       </article>
       <article>
         <img src="./images/t-shirt.webp" alt="">
         <h3>product 3</h3>
         <p>Description of product 3</p>
-        <p class="price">$39.99</p>
-        <button>Add to Cart</button>
+        <div class="purchase">
+          <p class="price">$39.99</p>
+          <button class="purchase-button">Add to Cart</button>
+        </div>
       </article>
       <article>
         <img src="./images/t-shirt.webp" alt="">
         <h3>product 4</h3>
         <p>Description of product 4</p>
-        <p class="price">$49.99</p>
-        <button>Add to Cart</button>
+        <div class="purchase">
+          <p class="price">$49.99</p>
+          <button class="purchase-button">Add to Cart</button>
+        </div>
       </article>
       <article>
         <img src="./images/t-shirt.webp" alt="">
-        <h3>product 4</h3>
-        <p>Description of product 4</p>
-        <p class="price">$49.99</p>
-        <button>Add to Cart</button>
+        <h3>product 5</h3>
+        <p>Description of product 5</p>
+        <div class="purchase">
+          <p class="price">$59.99</p>
+          <button class="purchase-button">Add to Cart</button>
+        </div>
       </article>
       <article>
         <img src="./images/t-shirt.webp" alt="">
-        <h3>product 4</h3>
-        <p>Description of product 4</p>
-        <p class="price">$49.99</p>
-        <button>Add to Cart</button>
+        <h3>product 6</h3>
+        <p>Description of product 6</p>
+        <div class="purchase">
+          <p class="price">$69.99</p>
+          <button class="purchase-button">Add to Cart</button>
+        </div>
       </article>
     </section>
+
+    <section class="tickets">
+      <div class="tickets-header">
+        <h2>BORING CONCERTS</h2>
+        <p>Don't miss out on the chance to see Masha Kondratenko live! Check out our upcoming concerts and secure your tickets now.</p>
+      </div>
+      <article class="ticket">
+        <p>Date: <span class="highlight">July 15, 2024</span></p>
+        <p>Location: <span class="highlight">Kyiv, Ukraine</span></p>
+        <p>Seats Available: <span class="highlight">100</span></p>
+        <div class="purchase">
+          <p class="price">$39.99</p>
+          <button class="purchase-button">Buy Ticket</button>
+        </div>
+      </article>
+      <article class="ticket">
+        <p>Date: <span class="highlight">August 20, 2024</span></p>
+        <p>Location: <span class="highlight">Lviv, Ukraine</span></p>
+        <p>Seats Available: <span class="highlight">150</span></p>
+        <div class="purchase">
+          <p class="price">$49.99</p>
+          <button class="purchase-button">Buy Ticket</button>
+        </div>
+      </article>
+      <article class="ticket">
+        <p>Date: <span class="highlight">September 10, 2024</span></p>
+        <p>Location: <span class="highlight">Odesa, Ukraine</span></p>
+        <p>Seats Available: <span class="highlight">200</span></p>
+        <div class="purchase">
+          <p class="price">$59.99</p>
+          <button class="purchase-button">Buy Ticket</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="partnership">
+      <h2>LIMITS FOR PARTNERSHIP</h2>
+      <p>We are open to collaborations and partnerships with brands, artists, and organizations that align with our vision. If you are interested in working together, please reach out to us through the contact information provided below. We look forward to exploring potential opportunities!</p>
+      <img src="./images/partnership.jpg" alt="Partnership">
+      <p>Ways to Partner:</p>
+      <ul>
+        <li>Brand Collaborations</li>
+        <li>Artist Partnerships</li>
+        <li>Organization Alliances</li>
+      </ul>
+      <p>Recent Metrics:</p>
+      <div class="about-points">
+        <div class="about-point">
+          <h2>214k+</h2>
+          <p>Monthly listeners</p>
+        </div>
+        <div class="about-point">
+          <h2>520k+</h2>
+          <p>Social Media Followers</p>
+        </div>
+        <div class="about-point">
+          <h2>14M+</h2>
+          <p>Total Streams</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <h2>OUR NEWSLETTER</h2>
+      <p>Stay updated with the latest news, releases, and exclusive offers from Masha Kondratenko. Subscribe to our newsletter and never miss out on exciting updates!</p>
+      <form class="shop-header">
+        <input type="email" placeholder="Enter your email" required class="email-input">
+        <button type="submit" id="newsletter-subscribe">Subscribe</button>
+      </form>
+    </section>
+
+    <section class="songs">
+      <h2>SONGS</h2>
+      <p>Discover the musical journey of Masha Kondratenko through her diverse collection of songs. From heartfelt ballads to energetic pop hits, explore the artistry and creativity that define her sound.</p>
+      <div class="songs-list">
+        <article class="song">
+          <button class="play-button" type="button" aria-label="Play song" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="play-icon" d="M8 5v14l11-7z"></path>
+              <path class="pause-icon" d="M6 5h4v14H6zM14 5h4v14h-4z"></path>
+            </svg>
+          </button>
+          <img src="./images/partnership.jpg" class="song-cover" alt="Song 1">
+          <h3>Don't touch</h3>
+          <p>Description of Song 1</p>    
+        </article>
+        <article class="song">
+          <button class="play-button" type="button" aria-label="Play song" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="play-icon" d="M8 5v14l11-7z"></path>
+              <path class="pause-icon" d="M6 5h4v14H6zM14 5h4v14h-4z"></path>
+            </svg>
+          </button>
+          <img src="./images/song-cover.png" class="song-cover" alt="Song 2">
+          <h3>No time to cry</h3>
+          <p>Description of Song 2</p>
+        </article>
+        <article class="song">
+          <button class="play-button" type="button" aria-label="Play song" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="play-icon" d="M8 5v14l11-7z"></path>
+              <path class="pause-icon" d="M6 5h4v14H6zM14 5h4v14h-4z"></path>
+            </svg>
+          </button>
+          <img src="./images/masha.webp" class="song-cover" alt="Song 3">
+          <h3>Un deux trois</h3>
+          <p>Description of Song 3</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <section class="contact">
+        <h2>CONTACTS</h2>
+        <p>For inquiries, collaborations, or any other questions, please reach out to us through the following contact information. We look forward to connecting with you!</p>
+        <ul>
+          <li>Email: <a href="mailto:info@marakondratenko.com">info@marakondratenko.com</a></li>
+          <li>Phone: +1 (123) 456-7890</li>
+          <li>Address: 123 Music Lane, Kyiv, Ukraine</li>
+          <li>Instagram: <a href="https://www.instagram.com/marakondratenko/" target="_blank">@marakondratenko</a></li>
+        </ul>
+        <p>&copy; 2024 Masha Kondratenko. All rights reserved.</p>
+      </section>
+    </footer>
+
   </div>
+  <script src="script.js"></script>
 </body>
 </html>

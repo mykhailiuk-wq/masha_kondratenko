@@ -1,0 +1,63 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Classic Cotton T-Shirt",
+      "description": "Soft and comfortable everyday cotton t-shirt",
+      "price": 19.99
+    },
+    {
+      "id": 2,
+      "name": "Premium Crew Neck Tee",
+      "description": "High-quality crew neck t-shirt with durability",
+      "price": 24.99
+    },
+    {
+      "id": 3,
+      "name": "V-Neck Fashion Tee",
+      "description": "Stylish v-neck design perfect for casual outings",
+      "price": 22.99
+    },
+    {
+      "id": 4,
+      "name": "Oversized Graphic T-Shirt",
+      "description": "Trendy oversized fit with eye-catching graphic print",
+      "price": 26.99
+    },
+    {
+      "id": 5,
+      "name": "Slim Fit Performance Tee",
+      "description": "Moisture-wicking athletic t-shirt for active wear",
+      "price": 29.99
+    },
+    {
+      "id": 6,
+      "name": "Vintage Wash Streetwear Tee",
+      "description": "Retro-style t-shirt with vintage wash finish",
+      "price": 28.99
+    }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "date": "July 15, 2024",
+      "location": "Kyiv, Ukraine",
+      "seatsAvailable": 100,
+      "price": 39.99
+    },
+    {
+      "id": 2,
+      "date": "August 20, 2024",
+      "location": "Lviv, Ukraine",
+      "seatsAvailable": 150,
+      "price": 49.99
+    },
+    {
+      "id": 3,
+      "date": "September 10, 2024",
+      "location": "Odesa, Ukraine",
+      "seatsAvailable": 200,
+      "price": 59.99
+    }
+  ]
+}

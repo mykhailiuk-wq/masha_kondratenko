@@ -248,22 +248,25 @@ button:hover {
 
 .about-point > p {
   max-width: 120px;
+  width: fit-content;
 }
 
 .shop {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(240px, max-content));
   gap: 20px;
   align-items: start;
 }
 
 .shop > article {
-  width: 100%;
-  max-width: fit-content;
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
   box-sizing: border-box;
   height: fit-content;
   background-color: #fff;
   padding: 20px;
+  gap: 10px;
 }
 
 article > img {
@@ -364,8 +367,270 @@ article > img {
 .search-container {
   display: flex;
   flex-direction: row;
+  gap: 20px;
+  align-items: center;
+  width: 100%;
+  max-width: 400px;
+}
+
+a {
+  color: #fff;
+}
+
+.contact > ul > li > a:hover {
+  color: #cbcbcb;
+  text-decoration: underline;
+}
+
+.contact > ul > li {
+  list-style: none;
+  margin-left: 0px;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.contact > ul {
+  padding: 0;
+  margin: 0;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tickets-header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.ticket {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+  height: fit-content;
+  background-color: #fff;
+  color: #000;
+  padding: 20px;
+  gap: 20px;
+  border: 1px solid #ccc;
+}
+
+.ticket > h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #000;
+  font-weight: bold;
+}
+
+.tickets {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: start;
+}
+
+.partnership {
+  display: flex;
+  flex-direction: column;
+  background-color: #000;
+  /*border: 1px solid #fff;*/
+  color: #fff;
+  gap: 20px;
+  padding: 0px;
+  align-items: start;
+}
+
+.partnership > h2 {
+  color: #fff;
+}
+
+.partnership > p {
+  max-width: 400px;
+}
+
+.partnership > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  list-style: none;
+  padding-left: 0;
+
+}
+
+.partnership > ul > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.partnership > ul > li::before {
+  content: "";
+  width: 2px;
+  height: 1em;      
+  background: #fff;
+  flex-shrink: 0;
+  margin-top: 0.1em; 
+}
+
+.highlight {
+  color: #000;
+  font-weight: bold;
+}
+
+.purchase {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+}
+
+.newsletter {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: start;
+  width: 100%;
+  max-width: fit-content;
+}
+
+.email-input {
+  display: flex;
+  flex-direction: row;
   gap: 8px;
   align-items: center;
   width: 100%;
   max-width: 400px;
+  box-sizing: border-box;
+  height: fit-content;
+  padding: 12px;
+  color: #fff;
+  font-family: 'Tinos';
+  font-size: 16px;
+  color: #000000;
+  font-weight: medium;
+  border-radius: 0;
+  border: none;
+  transition: #000000 1s ease;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #FFFFFF;
+  transition: ease-in, 0.3s;
+}
+
+.email-input:focus {
+  border-color: #fff;
+  outline: none;
+}
+
+.purchase-button {
+  width: fit-content;
+  height: fit-content;
+  padding: 12px;
+  color: #fff;
+  font-family: 'Tinos';
+  color: #000000;
+  font-weight: bold;
+  border-radius: 0;
+  border: none;
+  transition: #000000 1s ease;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #FFFFFF;
+  transition: ease-in, 0.3s;
+  cursor: pointer;
+}
+
+.purchase-button:hover {
+  border-width: 1px;
+  border-style: solid;
+  border-color: #FFFFFF;
+  color: #FFFFFF;
+  background-color: #000000;
+}
+
+.songs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: start;
+  width: 100%;
+}
+
+.songs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: start;
+  width: 100%;
+}
+
+.song {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+  width: 100%;
+  color: #fff;
+}
+
+.play-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #000;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.play-button:hover {
+  transform: scale(1.05);
+}
+
+.play-button svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.play-button .pause-icon {
+  display: none;
+}
+
+.play-button .play-icon {
+  display: block;
+}
+
+.play-button.is-active {
+  background-color: transparent;
+  color: #fff;
+}
+
+.play-button.is-active .play-icon {
+  display: none;
+}
+
+.play-button.is-active .pause-icon {
+  display: block;
+}
+
+.song-cover {
+  max-width: 60px;
+}
+
+::selection {
+  background-color: #cbcbcb; 
+  color: #000000;            
 }
